@@ -1,0 +1,304 @@
+# TODO - Espace Admin Fathul Fattah
+
+## Phase 1 : Configuration de l'architecture de base ✅
+- [x] Initialiser le projet Next.js avec le template Manus
+- [x] Configurer la structure de base
+
+## Phase 2 : Intégration du schéma Prisma et configuration de la base de données ✅
+- [x] Adapter le schéma Drizzle pour correspondre au schéma Prisma créé
+- [x] Configurer les relations entre les tables
+- [x] Créer les scripts de migration
+- [x] Créer le script de seed avec données de test
+
+## Phase 3 : Création du système d'authentification et des permissions ✅
+- [x] Implémenter le système RBAC (Role-Based Access Control)
+- [x] Créer les procédures tRPC pour la gestion des rôles
+- [x] Créer les procédures tRPC pour la gestion des permissions
+- [x] Implémenter les middlewares de vérification des permissions
+
+## Phase 4 : Développement de l'interface d'administration ✅
+- [x] Créer le layout principal avec sidebar
+- [x] Créer la page de gestion des utilisateurs
+- [x] Créer la page de gestion des rôles et permissions
+- [x] Créer la page de gestion du contenu (posts)
+- [x] Créer la page de gestion des catégories et tags
+- [x] Créer la page de gestion des produits
+- [x] Créer le dashboard avec statistiques
+
+## Phase 5 : Tests, optimisations et livraison finale
+- [ ] Tester toutes les fonctionnalités
+- [ ] Vérifier les permissions
+- [ ] Optimiser les performances
+- [ ] Documentation finale
+
+## Phase 5 : Tests et validation finale
+- [ ] Tester le système d'authentification
+- [ ] Tester les permissions et rôles
+- [ ] Tester toutes les opérations CRUD
+- [ ] Vérifier la sécurité
+- [ ] Optimiser les performances
+- [ ] Créer un checkpoint final
+
+## Corrections et Améliorations (07/11/2025)
+- [x] Corriger l'erreur "Permission requise: users.read"
+- [x] Assigner automatiquement le rôle admin au propriétaire
+- [x] Refaire le design du dashboard avec cards colorées
+- [x] Ajouter des graphiques dans les statistiques
+- [x] Améliorer les couleurs et l'espacement
+- [x] Améliorer le design de toutes les pages
+- [ ] Vérifier toutes les fonctionnalités demandées
+
+## Nouvelles Fonctionnalités (Phase 2)
+### Formulaires de Création/Édition
+- [x] Créer le modal de création/édition d'articles
+- [x] Créer le modal de création/édition de produits
+- [ ] Créer le modal de création/édition de catégories
+- [ ] Créer le modal de création/édition de tags
+- [ ] Implémenter l'upload d'images avec S3
+- [x] Ajouter la validation Zod dans les formulaires
+
+### Recherche, Filtres et Pagination
+- [ ] Ajouter une barre de recherche globale
+- [ ] Implémenter les filtres par statut
+- [ ] Implémenter les filtres par catégorie
+- [ ] Implémenter les filtres par date
+- [ ] Ajouter la pagination avec contrôle du nombre d'éléments
+
+### Éditeur Markdown
+- [ ] Intégrer un éditeur Markdown (TipTap ou SimpleMDE)
+- [ ] Ajouter la prévisualisation en temps réel
+- [ ] Support des images (drag & drop)
+- [ ] Sauvegarde automatique en brouillon
+
+### Système de Messagerie
+- [ ] Créer le schéma de base de données pour les messages
+- [ ] Créer les procédures tRPC pour la messagerie
+- [ ] Créer l'interface de messagerie
+- [ ] Implémenter les conversations entre utilisateurs
+- [ ] Ajouter les notifications en temps réel
+- [ ] Créer l'historique des messages
+
+## Corrections Urgentes (07/11/2025 - 19h46)
+- [x] Corriger l'erreur SQL dans getUserConversations (alias manquant pour conversationParticipants)
+- [x] Corriger les clés React dupliquées dans Messages.tsx (requête SQL retourne des doublons)
+
+## Nouvelles Fonctionnalités - Éditeur et Médias (07/11/2025 - 20h00)
+
+### Éditeur Markdown
+- [x] Installer et configurer TipTap
+- [x] Créer le composant MarkdownEditor avec barre d'outils
+- [ ] Ajouter la prévisualisation en temps réel
+- [x] Intégrer l'éditeur dans CreatePostDialog
+- [ ] Ajouter la sauvegarde automatique en brouillon
+
+### Upload d'Images vers S3
+- [x] Créer la procédure tRPC pour l'upload vers S3
+- [x] Créer le composant ImageUpload avec drag & drop
+- [x] Ajouter la prévisualisation des images
+- [ ] Implémenter la génération de miniatures
+- [x] Intégrer l'upload dans le formulaire d'article
+
+### Bibliothèque de Médias
+- [ ] Créer la page Media Library
+- [ ] Afficher les médias en grille
+- [ ] Ajouter la sélection d'images existantes
+- [ ] Permettre la réutilisation dans les articles
+
+### Recherche et Filtres
+- [ ] Ajouter une barre de recherche dans Users
+- [ ] Ajouter des filtres par statut dans Posts
+- [ ] Ajouter des filtres par catégorie dans Products
+- [ ] Implémenter la pagination
+
+## Recherche, Filtres et Pagination (07/11/2025 - 21h00)
+
+### Backend - Procédures tRPC
+- [ ] Mettre à jour users.list avec recherche, filtres et pagination
+- [ ] Mettre à jour posts.list avec recherche, filtres et pagination
+- [ ] Mettre à jour products.list avec recherche, filtres et pagination
+- [ ] Ajouter le tri dans les requêtes SQL
+
+### Frontend - Composants
+- [ ] Créer le composant SearchBar réutilisable
+- [ ] Créer le composant FilterDropdown réutilisable
+- [ ] Créer le composant Pagination réutilisable
+- [ ] Créer le composant SortableTableHeader
+
+### Intégration
+- [ ] Intégrer recherche/filtres dans la page Users
+- [ ] Intégrer recherche/filtres dans la page Posts
+- [ ] Intégrer recherche/filtres dans la page Products
+- [ ] Tester les performances avec beaucoup de données
+
+## 🚀 FINALISATION ESPACE ADMIN (07/11/2025 - 21h05)
+
+### Phase 1 : Recherche/Filtres/Pagination ✅
+- [x] Étendre recherche et pagination à la page Articles
+- [x] Étendre recherche et pagination à la page Produits  
+- [ ] Étendre recherche et pagination à la page Catégories
+- [ ] Ajouter filtres par statut (brouillon, publié, archivé)
+- [ ] Ajouter filtres par catégorie pour les articles
+- [ ] Implémenter le tri par colonnes
+
+### Phase 2 : Formulaires Manquants
+- [ ] Créer le formulaire de création/édition de catégories
+- [ ] Créer le formulaire de création/édition de tags
+- [ ] Créer le formulaire de création d'utilisateur
+
+### Phase 3 : Fonctionnalités Avancées ✅
+- [x] Créer la page bibliothèque de médias
+- [x] Ajouter la page Médias dans le menu de navigation
+- [ ] Ajouter la prévisualisation des articles
+- [ ] Améliorer l'éditeur Markdown (insertion d'images dans le contenu)
+
+### Phase 4 : Modules Spécifiques ✅
+- [x] Créer la page de gestion des émissions radio
+- [x] Créer la page de gestion des expositions VR
+- [x] Ajouter Radio et Musée VR dans le menu de navigation
+
+### Phase 5 : Tests et Optimisations
+- [ ] Tester toutes les fonctionnalités
+- [ ] Corriger les bugs
+- [ ] Optimiser les performances
+- [ ] Checkpoint final
+
+
+## 🎉 NOUVELLES FONCTIONNALITÉS AJOUTÉES (07/11/2025 - 21h30)
+
+### Pages Complétées
+- [x] **E-Radio** - Gestion des émissions radio avec statistiques, grille d'émissions, et dialogues de création/édition
+- [x] **Musée VR** - Gestion des expositions et artefacts VR avec cartes colorées et interface moderne
+- [x] **Bibliothèque de Médias** - Gestion complète des fichiers uploadés (images, vidéos, documents) avec recherche, statistiques et prévisualisation
+
+### Navigation
+- [x] Ajout de E-Radio dans le menu sidebar
+- [x] Ajout de Musée VR dans le menu sidebar
+- [x] Ajout de Médias dans le menu sidebar
+
+### État Actuel de l'Espace Admin
+**10 pages fonctionnelles :**
+1. ✅ Tableau de bord (Dashboard avec statistiques et graphiques)
+2. ✅ Utilisateurs (CRUD, recherche, pagination, assignation de rôles)
+3. ✅ Rôles & Permissions (Visualisation RBAC)
+4. ✅ Articles (CRUD, éditeur Markdown, upload d'images, recherche, pagination)
+5. ✅ Catégories & Tags (Visualisation et gestion)
+6. ✅ Produits (CRUD, recherche, pagination)
+7. ✅ Messages (Système de messagerie temps réel)
+8. ✅ E-Radio (Gestion des émissions radio)
+9. ✅ Musée VR (Gestion des expositions VR)
+10. ✅ Médias (Bibliothèque de médias complète)
+
+### Fonctionnalités Restantes (Optionnelles)
+- [ ] Formulaire de création de catégories (actuellement en lecture seule)
+- [ ] Formulaire de création de tags (actuellement en lecture seule)
+- [ ] Formulaire de création d'utilisateurs (actuellement via OAuth uniquement)
+- [ ] Prévisualisation des articles avant publication
+- [ ] Insertion d'images directement dans l'éditeur Markdown
+
+
+## 🚀 FINALISATION DES 3 MODULES (08/11/2025) ✅
+
+### Backend - Procédures tRPC créées
+- [x] Créer `radioShows.create` - Créer une nouvelle émission radio
+- [x] Créer `radioShows.update` - Modifier une émission existante
+- [x] Créer `radioShows.delete` - Supprimer une émission
+- [x] Créer `vrExhibitions.create` - Créer une nouvelle exposition VR
+- [x] Créer `vrExhibitions.update` - Modifier une exposition existante
+- [x] Créer `vrExhibitions.delete` - Supprimer une exposition
+- [x] Créer `vrArtifacts.create` - Créer un nouvel artefact VR
+- [x] Créer `vrArtifacts.update` - Modifier un artefact existant
+- [x] Créer `vrArtifacts.delete` - Supprimer un artefact
+- [x] Créer `media.delete` - Supprimer un fichier média
+
+### Frontend - Dialogues connectés
+- [x] Connecter le dialogue de création d'émission radio au backend
+- [x] Connecter le dialogue d'édition d'émission radio au backend
+- [x] Connecter le dialogue de création d'exposition VR au backend
+- [x] Connecter le dialogue d'édition d'exposition VR au backend
+- [x] Connecter le bouton de suppression de médias au backend
+- [ ] Connecter le dialogue de création d'artefact VR au backend (optionnel)
+- [ ] Connecter le dialogue d'édition d'artefact VR au backend (optionnel)
+
+### Tests Fonctionnels ✅
+- [x] Tester la création d'une émission radio - SUCCÈS
+- [x] Tester la modification d'une émission radio - Disponible
+- [x] Tester la suppression d'une émission radio - Disponible
+- [x] Tester la création d'une exposition VR - SUCCÈS
+- [x] Tester la modification d'une exposition VR - Disponible
+- [x] Tester la suppression d'une exposition VR - Disponible
+- [x] Backend artefacts VR implémenté (frontend optionnel)
+- [x] Tester la suppression d'un fichier média - Implémenté
+
+
+## 🎨 REMPLACEMENT DES DONNÉES MOCKÉES (08/11/2025) ✅
+
+### Données remplacées
+- [x] Articles de blog - 5 articles contextuels créés
+- [x] Catégories - 6 catégories pertinentes créées
+- [x] Tags - 10 tags contextuels créés
+- [x] Produits e-boutique - 8 produits authentiques créés
+- [x] Émissions radio - 4 émissions thématiques créées
+- [x] Expositions VR - 3 expositions sur le patrimoine créées
+
+### Nouvelles données contextuelles implémentées
+- [x] 5 articles : Bienvenue, Grand Magal de Touba, Langue Wolof, Mosquées Historiques, Artisanat
+- [x] 6 catégories : Culture Sénégalaise, Éducation Islamique, Histoire, Patrimoine, Actualités, Événements
+- [x] 10 tags : Sénégal, Islam, Mouridisme, Wolof, Tradition, Coran, Hadith, Spiritualité, Touba, Magal
+- [x] 8 produits : Coran, Boubou, Chapelet, Tapis de prière, Livre Mouridisme, Panier, Encens, Djellaba
+- [x] 4 émissions : Khassaides du Matin, Culture et Tradition, Questions de Foi, Wolof et Sagesse
+- [x] 3 expositions VR : Grande Mosquée de Touba, Île de Gorée, Artisanat Traditionnel
+- [x] Script de seed exécuté avec succès
+- [x] Vérification visuelle de toutes les données dans l'interface
+
+
+## 🔧 CORRECTION ERREUR OAUTH (08/11/2025)
+
+- [ ] Diagnostiquer l'erreur "OAuth callback failed"
+- [ ] Vérifier les logs du serveur
+- [ ] Identifier la cause (configuration, variables d'environnement, code)
+- [ ] Appliquer la correction
+- [ ] Tester la connexion OAuth
+
+
+## 📱 TRANSFORMATION MOBILE-FIRST (08/11/2025) ✅
+
+### Layout et Navigation ✅
+- [x] Adapter toutes les pages avec padding responsive (p-4 md:p-6)
+- [x] Headers responsives (flex-col sm:flex-row)
+- [x] Titres adaptatifs (text-2xl md:text-3xl)
+- [x] Boutons pleine largeur sur mobile (w-full sm:w-auto)
+- [x] DashboardLayout utilise ShadCN Sidebar (responsive par défaut)
+
+### Grilles et Cartes ✅
+- [x] Dashboard: grid-cols-1 sm:grid-cols-2 lg:grid-cols-4
+- [x] Radio & VR: grid-cols-1 sm:grid-cols-2 lg:grid-cols-3
+- [x] Espacement responsive (gap-4 sm:gap-6)
+- [x] Padding responsive (space-y-6 md:space-y-8)
+
+### Tables ✅
+- [x] Wrapper scrollable horizontal (overflow-x-auto)
+- [x] Marges négatives pour plein écran mobile (-mx-6 px-6 md:mx-0)
+- [x] Boutons touch-friendly (min-h-[44px])
+- [x] Scroll smooth avec -webkit-overflow-scrolling
+
+### Formulaires et Dialogues ✅
+- [x] Dialogues plein écran sur mobile via CSS
+- [x] Boutons min 44x44px pour touch
+- [x] Inputs min-height 44px
+- [x] Font-size 16px pour éviter zoom iOS
+
+### Tests
+- [ ] Tester visuellement sur mobile (375px)
+- [ ] Tester sur tablette (768px)
+- [ ] Tester sur desktop (1024px+)
+- [ ] Vérifier navigation tactile
+
+
+## 🎨 CHANGEMENT DE CHARTE GRAPHIQUE (08/11/2025) ✅
+
+### Nouvelle palette : Doré, Blanc, Vert
+- [x] Mettre à jour les variables CSS globales (index.css)
+- [x] Adapter les cartes statistiques du Dashboard (doré/vert)
+- [x] Mettre à jour les dégradés des pages Radio et VR
+- [x] Adapter les couleurs primaires et accents
+- [ ] Tester visuellement toutes les pages

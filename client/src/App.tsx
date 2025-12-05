@@ -1,0 +1,120 @@
+import { Toaster } from "@/components/ui/sonner";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import NotFound from "@/pages/NotFound";
+import { Route, Switch } from "wouter";
+import ErrorBoundary from "./components/ErrorBoundary";
+import { ThemeProvider } from "./contexts/ThemeContext";
+import DashboardLayout from "./components/DashboardLayout";
+import Dashboard from "./pages/Dashboard";
+import Users from "./pages/Users";
+import Posts from "./pages/Posts";
+import Products from "./pages/Products";
+import Categories from "./pages/Categories";
+import Roles from "./pages/Roles";
+import Messages from "./pages/Messages";
+import Radio from "./pages/Radio";
+import MuseumVR from "./pages/MuseumVR";
+import MediaLibrary from "./pages/MediaLibrary";
+import Portal from "./pages/Portal";
+import PortalArticles from "./pages/PortalArticles";
+import PortalContact from "./pages/PortalContact";
+import PortalEvents from "./pages/PortalEvents";
+
+function Router() {
+  return (
+    <Switch>
+      {/* Routes protégées avec DashboardLayout */}
+      <Route path="/">
+        <DashboardLayout>
+          <Dashboard />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/users">
+        <DashboardLayout>
+          <Users />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/posts">
+        <DashboardLayout>
+          <Posts />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/products">
+        <DashboardLayout>
+          <Products />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/categories">
+        <DashboardLayout>
+          <Categories />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/roles">
+        <DashboardLayout>
+          <Roles />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/messages">
+        <DashboardLayout>
+          <Messages />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/radio">
+        <DashboardLayout>
+          <Radio />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/museum-vr">
+        <DashboardLayout>
+          <MuseumVR />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/media">
+        <DashboardLayout>
+          <MediaLibrary />
+        </DashboardLayout>
+      </Route>
+      
+      {/* Routes publiques Portal (sans DashboardLayout) */}
+      <Route path="/portal" component={Portal} />
+      <Route path="/portal/articles" component={PortalArticles} />
+      <Route path="/portal/events" component={PortalEvents} />
+      <Route path="/portal/contact" component={PortalContact} />
+      
+      <Route path="/404" component={NotFound} />
+      <Route component={NotFound} />
+    </Switch>
+  );
+}
+
+// NOTE: About Theme
+// - First choose a default theme according to your design style (dark or light bg), than change color palette in index.css
+//   to keep consistent foreground/background color across components
+// - If you want to make theme switchable, pass `switchable` ThemeProvider and use `useTheme` hook
+
+function App() {
+  return (
+    <ErrorBoundary>
+      <ThemeProvider
+        defaultTheme="light"
+        // switchable
+      >
+        <TooltipProvider>
+          <Toaster />
+          <Router />
+        </TooltipProvider>
+      </ThemeProvider>
+    </ErrorBoundary>
+  );
+}
+
+export default App;
